@@ -1,0 +1,6 @@
+{
+  "name": "Voice BI Dashboard",
+  "description": "Modern AI SaaS dashboard for voice-native business intelligence, transforming spreadsheets into intelligent conversational agents.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI-powered BI", "Voice Interaction", "Excel Data Analysis"]
+}
